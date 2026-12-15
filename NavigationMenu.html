@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Navigation Menu</title>
+    <style>
+       body{
+        margin: 20px 2%;
+        border: 2px solid black;
+        padding: 4px 8px 42px;
+        min-height: 160px;
+        font-family: "times new roman", sans-serif;
+    }
+    header
+    {
+        display: block;
+        background: lightgray;
+        padding: 19px 10px;
+        text-align: center;
+        margin-bottom: 15px;
+
+    }
+    header span{
+        color: red;
+        display: inline;
+    }
+    .inline-block-menu ul{
+        list-style-type: none;
+        padding: 0px;
+        margin: 0 0 10px 0;
+    }
+    .inline-block-menu li {
+        display: inline-block;
+        margin-right: 10px;
+
+    }
+    .inline-block-menu a{
+        display: inline-block;
+        text-decoration: none;
+        color: purple;
+        padding: 10px 5px;
+        background: lightblue;
+    }
+    .float-menu ul{
+        list-style-type: none;
+        padding: 0px;
+        margin: 0;
+    }
+    .float-menu li {
+        margin-right: 10px;
+        float: left ;
+    }
+    .float-menu a{
+        display: inline-block;
+        text-decoration: none;
+        color: purple;
+        padding: 10px 5px;
+        background: lightgreen;
+    }
+    .clear{
+        clear: both;
+    }
+
+    </style>
+</head>
+<body>
+    <header>
+        My <span>Website</span> Navigation
+    </header>
+    <nav class="inline-block-menu" aria-level="Main Navigation">
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Service</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    </nav>
+    <nav class="float-menu" aria-label="User Navigation">
+        <ul>
+            <li><a href="#">Dashboard</a></li>
+            <li><a href="#">Profile</a></li>
+            <li><a href="#">Messages</a></li>
+            <li><a href="#">Logout</a></li>
+        </ul>
+    </nav>
+</body>
+</html>
